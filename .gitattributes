@@ -1,0 +1,6 @@
+# NinjaTrader only recognizes its "#region NinjaScript generated code" block in CRLF files.
+# With LF endings it appends a second copy on every compile and the assembly stops building
+# (docs/PROBLEMS-AND-SOLUTIONS.md). Keep NinjaScript and PowerShell files CRLF on every checkout.
+*.cs   text eol=crlf
+*.ps1  text eol=crlf
+*.md   text

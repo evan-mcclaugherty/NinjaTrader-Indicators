@@ -1,0 +1,22 @@
+# NinjaTrader build output (if this folder ever sits inside bin\Custom)
+/bin/
+/obj/
+*.dll
+*.pdb
+errors.csv
+
+# Runtime files the indicators write under Documents\NinjaTrader 8 (see docs/DATA.md)
+/BreakevenArrows/
+/RedNewsLines/
+/es-daily-brief/
+/LineStudy/
+token.txt
+*.cache.json
+trades.txt
+*.sqlite
+*.sqlite3
+
+# Editors
+/.vs/
+/.vscode/
+*.code-workspace
