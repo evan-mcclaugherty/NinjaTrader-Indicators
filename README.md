@@ -146,6 +146,11 @@ This is a personal toolset, built for real use on the developer's own charts dur
 
 **Edits made for publishing.** `EsDailyBrief`'s default GitHub owner is now `your-github-user`; a personal remark in one changelog comment was removed; and broken character encoding (garbled dashes, arrows and button glyphs) was repaired in `EvansBarStopEntry` and `VolWLinRegBandsDetrended`. Two comments in V2 that named a script from another project now describe it generically, and a few comments, one tooltip and the operand order of one comparison were reworded. No logic was changed.
 
+## Related repositories
+
+- **[PriceActionBarReader](https://github.com/evan-mcclaugherty/PriceActionBarReader)**: a price-action bar-reading indicator and a Python backtester. It is a separate repository because it is a research project with its own Python code, data formats and history; its recorder and label tool use `VolWLinRegBandsV2` from this repository.
+- **[NinjaTrader-CopyTrader](https://github.com/evan-mcclaugherty/NinjaTrader-CopyTrader)**: the add-on that copies one leader account to the trader's other prop-firm accounts.
+
 ## License
 
 Copyright © 2026 Evan McClaugherty. All rights reserved; published for viewing only. See [LICENSE](LICENSE). The code compiles against NinjaTrader's API but includes none of NinjaTrader's source.
