@@ -19,6 +19,17 @@ The most interesting part is the regression rewrite: how a working indicator was
 
 ---
 
+## Screenshots
+
+![EvansSwingVolume on a 5-minute MES chart: each leg between swing pivots drawn as a line, with a box naming its direction, whether its volume is gaining or fading, the volume ratio and an effort-versus-result mark such as ABSORB or CLIMAX](docs/images/swing-volume.png)
+<sub>EvansSwingVolume: each leg between swing pivots, read in plain words (direction, volume gaining or fading, the ratio, and ABSORB or CLIMAX).</sub>
+
+![VolHeatmapBands on a 5-minute MES chart: two horizontal bands across the overnight and day session where volume at price crossed the threshold, yellow for the lighter one and red for the heavier](docs/images/heatmap-bands.png)
+<sub>VolHeatmapBands: only the price bands where volume crossed the threshold are drawn, yellow to red as volume grows.</sub>
+
+![EvansPriceActionColor on a 5-minute MES chart: candles in light and dark shades of green and red by body size, with inside-bar labels ib, ii and ioi under the bars](docs/images/price-action-color.png)
+<sub>EvansPriceActionColor: candles shaded by body-to-range ratio, with inside-bar chains (ib, ii) and ioi labelled.</sub>
+
 ## What it does
 
 Every indicator is a chart study. Only one of them places orders, and only after the trader arms it (`EvansBarStopEntry`); one reads the account's fills (`BreakevenArrows`). Line counts include NinjaTrader's generated region (56 lines in each indicator file).
